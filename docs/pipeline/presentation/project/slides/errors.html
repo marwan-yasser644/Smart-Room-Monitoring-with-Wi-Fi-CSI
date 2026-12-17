@@ -1,0 +1,26 @@
+<section id="errors">
+<p class="kicker">12 · Error analysis</p>
+<h2>Main weakness: moving vs. still</h2>
+<div class="body-top" style="display:grid; grid-template-columns:840px 1fr; gap:64px">
+<div style="display:flex; flex-direction:column; gap:14px">
+<div class="cm">
+<p class="h"></p><p class="h">Predicted empty</p><p class="h">Predicted still</p><p class="h">Predicted moving</p>
+<p class="r">True empty</p><p class="c c-hi">197 · 68%</p><p class="c c-lo">76 · 26%</p><p class="c c-lo">18 · 6%</p>
+<p class="r">True still</p><p class="c c-lo">36 · 12%</p><p class="c c-hi">188 · 65%</p><p class="c c-lo">66 · 23%</p>
+<p class="r">True moving</p><p class="c c-lo">25 · 9%</p><p class="c c-alert">125 · 44%</p><p class="c c-hi">134 · 47%</p>
+</div>
+<p class="small">Out-of-fold window confusion matrix (count · row %), RBF-SVM. Orange cell: the main error.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:22px">
+<p class="txt" style="font-weight:600; color:#12203A">F1-score per class</p>
+<div class="hrow" style="grid-template-columns:200px 1fr 90px"><p class="hlab">Empty room</p><div class="htrack"><div class="hbar" style="width:71.8%; background:#2A78D6"></div></div><p class="hval">0.72</p></div>
+<div class="hrow" style="grid-template-columns:200px 1fr 90px"><p class="hlab">Person still</p><div class="htrack"><div class="hbar" style="width:55.4%; background:#D9592A"></div></div><p class="hval">0.55</p></div>
+<div class="hrow" style="grid-template-columns:200px 1fr 90px"><p class="hlab">Person moving</p><div class="htrack"><div class="hbar" style="width:53.4%; background:#148F63"></div></div><p class="hval">0.53</p></div>
+<div style="display:flex; flex-direction:column; gap:6px; margin-top:12px"><h3>Likely cause</h3><p class="txt">Slow or partial walking changes the channel about as much as a seated person’s small movements.</p></div>
+<div style="display:flex; flex-direction:column; gap:6px"><h3>Second issue</h3><p class="txt">Two empty-room recordings (00:35, 00:47) look occupied; both show unusual signal swings.</p></div>
+</div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>The confusion matrix shows where the errors are. Empty room is recognised best. The main weakness is the orange cell: 125 of 284 moving windows, 44%, were predicted as still. Our likely explanation is that slow or partial walking changes the channel about as much as the small movements of a seated person; this is an interpretation, not a proven cause. A second issue is two empty-room recordings that look occupied, both with unusual RSSI-linked level swings that we cannot explain from the recording protocol.</aside>
+</section>

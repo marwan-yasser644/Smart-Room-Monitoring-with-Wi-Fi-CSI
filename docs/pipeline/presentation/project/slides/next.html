@@ -1,0 +1,23 @@
+<section id="next" class="dark">
+<p class="kicker">17 · Conclusion &amp; future work</p>
+<h2 style="width:1500px">One ESP32 can detect occupancy; activity needs more data</h2>
+<div class="grid2 body-top" style="gap:40px">
+<div class="card" style="gap:20px">
+<h3>What we achieved</h3>
+<div style="display:flex; gap:16px; align-items:flex-start"><x-icon name="CheckCircle" style="width:36px; height:36px; color:#7FB2EE; flex:none"></x-icon><p class="txt">Verified CSI parsing and a clean dataset of 90,356 packets</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><x-icon name="CheckCircle" style="width:36px; height:36px; color:#7FB2EE; flex:none"></x-icon><p class="txt">Leakage-free evaluation: 82.1% empty vs. occupied, 60.0% for three classes</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><x-icon name="CheckCircle" style="width:36px; height:36px; color:#7FB2EE; flex:none"></x-icon><p class="txt">DSS lifts correct reported states from 60.4% to 80.1%</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><x-icon name="CheckCircle" style="width:36px; height:36px; color:#7FB2EE; flex:none"></x-icon><p class="txt">Working API, dashboard and 55 automated tests</p></div>
+</div>
+<div class="card" style="gap:20px">
+<h3>Future work</h3>
+<div style="display:flex; gap:16px; align-items:flex-start"><p class="num-dot" style="width:44px; height:44px; line-height:44px; font-size:24px">1</p><p class="txt">Record a new session on another day as a true test set</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><p class="num-dot" style="width:44px; height:44px; line-height:44px; font-size:24px">2</p><p class="txt">More people, rooms and real transitions (enter, sit, leave)</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><p class="num-dot" style="width:44px; height:44px; line-height:44px; font-size:24px">3</p><p class="txt">Verify live ESP32 inference with the hotspot connected</p></div>
+<div style="display:flex; gap:16px; align-items:flex-start"><p class="num-dot" style="width:44px; height:44px; line-height:44px; font-size:24px">4</p><p class="txt">Richer CSI (more sub-carriers) to help separate still from moving</p></div>
+</div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>To conclude: with a single low-cost ESP32 we built a complete, honestly evaluated pipeline from radio signal to dashboard. Detecting whether the room is occupied works well, at 82.1%. Distinguishing still from moving is harder, at 60% for three classes, and the DSS makes the system's output far more reliable. The most valuable next step is a new recording session on another day, used only as a test set, followed by more people and rooms and a verified live demo.</aside>
+</section>

@@ -1,0 +1,25 @@
+<section id="limits">
+<p class="kicker">16 · Limitations &amp; challenges</p>
+<h2>What our results do not show yet</h2>
+<div class="grid2 body-top" style="gap:40px">
+<div class="card bar-still" style="gap:22px">
+<h3>Limitations</h3>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge still" style="width:56px; height:56px"><x-icon name="Users"></x-icon></div><p class="txt">One person</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge still" style="width:56px; height:56px"><x-icon name="Home"></x-icon></div><p class="txt">One room</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge still" style="width:56px; height:56px"><x-icon name="Clock"></x-icon></div><p class="txt">One recording session (~45 minutes)</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge still" style="width:56px; height:56px"><x-icon name="Database"></x-icon></div><p class="txt">Only 15 independent recordings</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge still" style="width:56px; height:56px"><x-icon name="Warning"></x-icon></div><p class="txt"><b>Live ESP32 inference not yet verified</b>: the board could not join its hotspot during testing</p></div>
+</div>
+<div class="card bar-blue" style="gap:22px">
+<h3>Challenges we handled</h3>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge" style="width:56px; height:56px"><x-icon name="Lightning"></x-icon></div><p class="txt">Sudden gain dips in the raw signal</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge" style="width:56px; height:56px"><x-icon name="Activity"></x-icon></div><p class="txt">Signal drift between recordings</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge" style="width:56px; height:56px"><x-icon name="Search"></x-icon></div><p class="txt">Still and moving look similar</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge" style="width:56px; height:56px"><x-icon name="Tool"></x-icon></div><p class="txt">Serial corruption (3 packets excluded)</p></div>
+<div style="display:flex; gap:18px; align-items:center"><div class="badge" style="width:56px; height:56px"><x-icon name="Lock"></x-icon></div><p class="txt">Avoiding data leakage in evaluation</p></div>
+</div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>We want to be clear about the limits. All data comes from one person, one room and one session of about 45 minutes, so we have only 15 independent recordings, and we cannot claim the model works in other rooms, with other people or on other days. Live inference from the ESP32 is implemented and the serial connection works, but it has not been verified end to end with live CSI, because the board could not join its hotspot during our test. On the right are the engineering challenges we handled: gain dips, drift, the similarity between still and moving, serial corruption, and preventing data leakage.</aside>
+</section>

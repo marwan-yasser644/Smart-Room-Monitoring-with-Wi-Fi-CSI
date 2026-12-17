@@ -1,0 +1,20 @@
+<section id="features">
+<p class="kicker">09 · Pattern recognition workflow</p>
+<h2>From a 3-second window to class probabilities</h2>
+<div class="body-top" style="display:flex; gap:14px; align-items:stretch">
+<p class="step" style="flex:1">3-s window: 300 packets × 51 sub-carriers</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step key" style="flex:1">17 dynamic features</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1">Standardise (fitted on training data only)</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step key" style="flex:1">RBF-SVM classifier</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step out" style="flex:1">P(empty), P(still), P(moving)</p>
+</div>
+<div class="grid3" style="margin-top:32px">
+<div class="card bar-blue"><h3>Robust variability</h3><p class="txt">Spread and range of the signal level, dip rate, dip-free variation per sub-carrier</p></div>
+<div class="card bar-still"><h3>Shape &amp; motion</h3><p class="txt">Gain-independent shape change, correlated change across sub-carriers, packet-to-packet change</p></div>
+<div class="card bar-moving"><h3>Slow dynamics</h3><p class="txt">Smoothed level change, energy share at 0.2–2 Hz, RSSI fluctuation</p></div>
+</div>
+<div class="callout" style="margin-top:32px"><x-icon name="Search"></x-icon><p class="txt"><b>Finding:</b> adding 8 static features (absolute level, RSSI, sub-carrier profile) made every model worse, e.g. SVM macro-F1 0.561 → 0.428. They describe drift between recordings, not the room state.</p></div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>This is the pattern-recognition pipeline. Each window of 300 packets becomes 17 dynamic features in three groups: how variable the signal is, how its shape across sub-carriers changes, and slow changes typical of walking. Features are standardised using statistics from the training data only, then an RBF support vector machine outputs a probability for each class. An important finding: absolute or static features looked useful but hurt every model, because they capture differences between recordings rather than the room state.</aside>
+</section>

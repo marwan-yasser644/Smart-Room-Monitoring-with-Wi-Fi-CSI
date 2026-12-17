@@ -1,0 +1,22 @@
+<section id="preprocessing">
+<p class="kicker">07 · Data processing pipeline</p>
+<h2>From raw serial lines to clean windows</h2>
+<div class="body-top" style="display:flex; gap:16px; align-items:stretch">
+<div class="card" style="flex:1; padding:28px 24px"><p class="num-dot">1</p><h3>Read raw CSV</h3><p class="big" style="font-size:44px">90,359</p><p class="small">rows, read-only</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1; padding:28px 24px"><p class="num-dot">2</p><h3>Validate strictly</h3><p class="big" style="font-size:44px">25 + 128</p><p class="small">fields and CSI values per packet</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1; padding:28px 24px"><p class="num-dot">3</p><h3>Exclude bad packets</h3><p class="big" style="font-size:44px">3</p><p class="small">corrupted, logged by row</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1; padding:28px 24px"><p class="num-dot">4</p><h3>Amplitude |H|</h3><p class="big" style="font-size:44px">51</p><p class="small">usable sub-carriers</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1; padding:28px 24px"><p class="num-dot">5</p><h3>Window</h3><p class="big" style="font-size:44px">865</p><p class="small">windows of 3 s, one per second</p></div>
+</div>
+<div class="grid2" style="margin-top:36px">
+<div class="callout info"><x-icon name="Lock"></x-icon><p class="txt"><b>Raw data is never modified:</b> SHA-256 hashes are identical before and after processing.</p></div>
+<div class="callout info"><x-icon name="Verified"></x-icon><p class="txt"><b>Format verified three ways:</b> firmware source, ESP-IDF documentation, and the data itself.</p></div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>Five processing steps. We read 90,359 rows without ever changing the raw files. Every packet must pass strict validation: 25 metadata fields, 128 CSI values, a valid label and timestamp. Three packets were corrupted on the serial link, so they were excluded and logged with their row numbers, leaving 90,356. We convert each sub-carrier to amplitude and keep the 51 usable ones. Finally, consecutive packets are grouped into 3-second windows with a new window every second, giving 865 windows.</aside>
+</section>

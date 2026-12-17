@@ -1,0 +1,200 @@
+[
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 1,
+    "min_consecutive": 1,
+    "coverage": 0.9872832369942196,
+    "decided_accuracy": 0.6042154566744731,
+    "wrong_rate": 0.39075144508670523,
+    "state_changes_per_min": 11.353785127251095,
+    "occupancy_coverage": 0.7005780346820809,
+    "occupancy_decided_accuracy": 0.8597359735973598
+  },
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 1,
+    "min_consecutive": 3,
+    "coverage": 0.9468208092485549,
+    "decided_accuracy": 0.6495726495726496,
+    "wrong_rate": 0.33179190751445087,
+    "state_changes_per_min": 2.5546016536314964,
+    "occupancy_coverage": 0.684393063583815,
+    "occupancy_decided_accuracy": 0.8733108108108109
+  },
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 5,
+    "min_consecutive": 1,
+    "coverage": 0.7838150289017342,
+    "decided_accuracy": 0.6799410029498525,
+    "wrong_rate": 0.2508670520231214,
+    "state_changes_per_min": 2.6255628106768154,
+    "occupancy_coverage": 0.6855491329479769,
+    "occupancy_decided_accuracy": 0.8802698145025295
+  },
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 5,
+    "min_consecutive": 3,
+    "coverage": 0.7745664739884393,
+    "decided_accuracy": 0.6791044776119403,
+    "wrong_rate": 0.24855491329479767,
+    "state_changes_per_min": 1.9869123972689415,
+    "occupancy_coverage": 0.6578034682080924,
+    "occupancy_decided_accuracy": 0.8804920913884007
+  },
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 10,
+    "min_consecutive": 1,
+    "coverage": 0.7167630057803468,
+    "decided_accuracy": 0.7129032258064516,
+    "wrong_rate": 0.20578034682080926,
+    "state_changes_per_min": 1.6321066120423449,
+    "occupancy_coverage": 0.692485549132948,
+    "occupancy_decided_accuracy": 0.8864774624373957
+  },
+  {
+    "confidence_threshold": 0.5,
+    "smoothing_windows": 10,
+    "min_consecutive": 3,
+    "coverage": 0.6959537572254335,
+    "decided_accuracy": 0.7109634551495017,
+    "wrong_rate": 0.20115606936416186,
+    "state_changes_per_min": 1.06441735567979,
+    "occupancy_coverage": 0.6658959537572254,
+    "occupancy_decided_accuracy": 0.8871527777777778
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 1,
+    "min_consecutive": 1,
+    "coverage": 0.9618497109826589,
+    "decided_accuracy": 0.6081730769230769,
+    "wrong_rate": 0.376878612716763,
+    "state_changes_per_min": 10.71513471384322,
+    "occupancy_coverage": 0.7005780346820809,
+    "occupancy_decided_accuracy": 0.8597359735973598
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 1,
+    "min_consecutive": 3,
+    "coverage": 0.9167630057803469,
+    "decided_accuracy": 0.6494325346784363,
+    "wrong_rate": 0.3213872832369942,
+    "state_changes_per_min": 2.4126793395408574,
+    "occupancy_coverage": 0.684393063583815,
+    "occupancy_decided_accuracy": 0.8733108108108109
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 5,
+    "min_consecutive": 1,
+    "coverage": 0.6439306358381502,
+    "decided_accuracy": 0.7432675044883303,
+    "wrong_rate": 0.1653179190751445,
+    "state_changes_per_min": 1.7740289261329836,
+    "occupancy_coverage": 0.6855491329479769,
+    "occupancy_decided_accuracy": 0.8802698145025295
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 5,
+    "min_consecutive": 3,
+    "coverage": 0.6161849710982659,
+    "decided_accuracy": 0.7317073170731707,
+    "wrong_rate": 0.1653179190751445,
+    "state_changes_per_min": 1.1353785127251095,
+    "occupancy_coverage": 0.6578034682080924,
+    "occupancy_decided_accuracy": 0.8804920913884007
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 10,
+    "min_consecutive": 1,
+    "coverage": 0.5745664739884393,
+    "decided_accuracy": 0.7847082494969819,
+    "wrong_rate": 0.12369942196531791,
+    "state_changes_per_min": 0.9224950415891514,
+    "occupancy_coverage": 0.692485549132948,
+    "occupancy_decided_accuracy": 0.8864774624373957
+  },
+  {
+    "confidence_threshold": 0.55,
+    "smoothing_windows": 10,
+    "min_consecutive": 3,
+    "coverage": 0.5433526011560693,
+    "decided_accuracy": 0.7914893617021277,
+    "wrong_rate": 0.11329479768786127,
+    "state_changes_per_min": 0.7096115704531935,
+    "occupancy_coverage": 0.6658959537572254,
+    "occupancy_decided_accuracy": 0.8871527777777778
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 1,
+    "min_consecutive": 1,
+    "coverage": 0.6728323699421965,
+    "decided_accuracy": 0.6357388316151202,
+    "wrong_rate": 0.24508670520231213,
+    "state_changes_per_min": 6.031698348852144,
+    "occupancy_coverage": 0.7005780346820809,
+    "occupancy_decided_accuracy": 0.8597359735973598
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 1,
+    "min_consecutive": 3,
+    "coverage": 0.6208092485549133,
+    "decided_accuracy": 0.6741154562383612,
+    "wrong_rate": 0.2023121387283237,
+    "state_changes_per_min": 1.3482619838610674,
+    "occupancy_coverage": 0.684393063583815,
+    "occupancy_decided_accuracy": 0.8733108108108109
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 5,
+    "min_consecutive": 1,
+    "coverage": 0.46936416184971097,
+    "decided_accuracy": 0.7832512315270936,
+    "wrong_rate": 0.10173410404624278,
+    "state_changes_per_min": 1.1353785127251095,
+    "occupancy_coverage": 0.6855491329479769,
+    "occupancy_decided_accuracy": 0.8802698145025295
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 5,
+    "min_consecutive": 3,
+    "coverage": 0.43583815028901735,
+    "decided_accuracy": 0.8010610079575596,
+    "wrong_rate": 0.08670520231213873,
+    "state_changes_per_min": 0.6386504134078741,
+    "occupancy_coverage": 0.6578034682080924,
+    "occupancy_decided_accuracy": 0.8804920913884007
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 10,
+    "min_consecutive": 1,
+    "coverage": 0.3919075144508671,
+    "decided_accuracy": 0.8436578171091446,
+    "wrong_rate": 0.06127167630057803,
+    "state_changes_per_min": 0.3548057852265967,
+    "occupancy_coverage": 0.692485549132948,
+    "occupancy_decided_accuracy": 0.8864774624373957
+  },
+  {
+    "confidence_threshold": 0.6,
+    "smoothing_windows": 10,
+    "min_consecutive": 3,
+    "coverage": 0.3676300578034682,
+    "decided_accuracy": 0.8490566037735849,
+    "wrong_rate": 0.055491329479768786,
+    "state_changes_per_min": 0.14192231409063868,
+    "occupancy_coverage": 0.6658959537572254,
+    "occupancy_decided_accuracy": 0.8871527777777778
+  }
+]

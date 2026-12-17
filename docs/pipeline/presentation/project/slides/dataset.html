@@ -1,0 +1,18 @@
+<section id="dataset">
+<p class="kicker">06 · Dataset collection</p>
+<h2>Three room states, five recordings each</h2>
+<div class="grid3 body-top">
+<div class="card bar-empty rise" style="--i:0"><div class="badge empty"><x-icon name="Home"></x-icon></div><h3>Empty room</h3><p class="txt">Everyone leaves the room before recording starts.</p><p class="txt" style="margin-top:auto"><b style="color:#12203A">5 recordings · 30,392 packets</b></p></div>
+<div class="card bar-still rise" style="--i:1"><div class="badge still"><x-icon name="Users"></x-icon></div><h3>Person still</h3><p class="txt">One person sits at the desk and avoids typing or moving.</p><p class="txt" style="margin-top:auto"><b style="color:#12203A">5 recordings · 30,285 packets</b></p></div>
+<div class="card bar-moving rise" style="--i:2"><div class="badge moving"><x-icon name="Activity"></x-icon></div><h3>Person moving</h3><p class="txt">One person walks along the same planned path.</p><p class="txt" style="margin-top:auto"><b style="color:#12203A">5 recordings · 29,679 packets</b></p></div>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px; margin-top:32px">
+<div class="card" style="padding:24px 28px; gap:4px"><p class="big" style="font-size:52px">15</p><p class="small">labelled recordings</p></div>
+<div class="card" style="padding:24px 28px; gap:4px"><p class="big" style="font-size:52px">90,356</p><p class="small">valid CSI packets</p></div>
+<div class="card" style="padding:24px 28px; gap:4px"><p class="big" style="font-size:52px">60 s</p><p class="small">per recording, ~100 packets/s</p></div>
+<div class="card" style="padding:24px 28px; gap:4px"><p class="big" style="font-size:52px">1</p><p class="small">unlabelled capture, excluded</p></div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>We recorded three classes with a fixed protocol shown by the recorder script: empty room, one person sitting still at the desk, and one person walking the same path. Five 60-second recordings per class give 15 recordings and 90,356 valid packets, almost perfectly balanced. One early exploratory capture has no label, so it was excluded from training and documented instead of silently deleted.</aside>
+</section>

@@ -1,0 +1,25 @@
+<section id="protocol">
+<p class="kicker">10 · Evaluation method</p>
+<h2>Test only on recordings the model never saw</h2>
+<div class="body-top" style="display:grid; grid-template-columns:1fr 860px; gap:64px">
+<div style="display:flex; flex-direction:column; gap:26px">
+<div style="display:flex; gap:20px; align-items:flex-start"><div class="badge still"><x-icon name="Warning"></x-icon></div><p class="txt">Windows from one recording are near-duplicates. A random split would leak them into training.</p></div>
+<div style="display:flex; gap:20px; align-items:flex-start"><div class="badge"><x-icon name="Check"></x-icon></div><p class="txt">Each fold holds out one whole recording per class and trains on the other 12.</p></div>
+<div style="display:flex; gap:20px; align-items:flex-start"><div class="badge"><x-icon name="Settings"></x-icon></div><p class="txt">Scaling is fitted inside each training fold; hyper-parameters are fixed.</p></div>
+</div>
+<div class="card" style="gap:14px">
+<p class="small" style="font-weight:600">Held-out recordings per fold (start times)</p>
+<div style="display:grid; grid-template-columns:170px repeat(5, 1fr); gap:10px">
+<p class="small"></p><p class="small" style="text-align:center; font-weight:600">Fold 1</p><p class="small" style="text-align:center; font-weight:600">Fold 2</p><p class="small" style="text-align:center; font-weight:600">Fold 3</p><p class="small" style="text-align:center; font-weight:600">Fold 4</p><p class="small" style="text-align:center; font-weight:600">Fold 5</p>
+<p class="txt" style="align-content:center">Empty</p><p class="chip" style="align-self:stretch; text-align:center">00:21</p><p class="chip" style="align-self:stretch; text-align:center">00:35</p><p class="chip" style="align-self:stretch; text-align:center">00:43</p><p class="chip" style="align-self:stretch; text-align:center">00:47</p><p class="chip" style="align-self:stretch; text-align:center">00:51</p>
+<p class="txt" style="align-content:center">Still</p><p class="chip warn" style="align-self:stretch; text-align:center">00:26</p><p class="chip warn" style="align-self:stretch; text-align:center">00:33</p><p class="chip warn" style="align-self:stretch; text-align:center">00:54</p><p class="chip warn" style="align-self:stretch; text-align:center">00:57</p><p class="chip warn" style="align-self:stretch; text-align:center">00:59</p>
+<p class="txt" style="align-content:center">Moving</p><p class="chip" style="align-self:stretch; text-align:center; background:#DDF1E8; color:#0E5E41">00:28</p><p class="chip" style="align-self:stretch; text-align:center; background:#DDF1E8; color:#0E5E41">00:31</p><p class="chip" style="align-self:stretch; text-align:center; background:#DDF1E8; color:#0E5E41">00:39</p><p class="chip" style="align-self:stretch; text-align:center; background:#DDF1E8; color:#0E5E41">01:01</p><p class="chip" style="align-self:stretch; text-align:center; background:#DDF1E8; color:#0E5E41">01:05</p>
+</div>
+<p class="small">Every recording is tested exactly once.</p>
+</div>
+</div>
+<div class="callout info" style="margin-top:36px"><x-icon name="Database"></x-icon><p class="txt"><b>Effective sample size = 15 recordings,</b> not 865 windows. That is why we report spread across folds.</p></div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>This is the most important methodological decision. Neighbouring windows overlap and share the same conditions, so a random split would put near-copies of test data into training and inflate accuracy. Instead we use recording-level cross-validation: in each of five folds, one complete recording per class is held out and the model trains on the other twelve. Every recording is tested exactly once, and we never tuned on test data. The honest sample size is 15 recordings.</aside>
+</section>

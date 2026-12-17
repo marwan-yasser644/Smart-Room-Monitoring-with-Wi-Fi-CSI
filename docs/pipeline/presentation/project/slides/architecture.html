@@ -1,0 +1,32 @@
+<section id="architecture">
+<p class="kicker">04 · System architecture</p>
+<h2>Three layers: sensing, learning, serving</h2>
+<div class="body-top" style="display:flex; flex-direction:column; gap:28px">
+<div style="display:flex; gap:14px; align-items:stretch">
+<div class="card tint" style="width:230px; flex:none; padding:20px 22px; justify-content:center; gap:4px"><p class="kicker" style="margin:0">Sensing</p><p class="small">hardware</p></div>
+<p class="step" style="flex:1; font-size:24px">Wi-Fi hotspot</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">ESP32 · csi_recv_router firmware</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">USB serial · 921,600 baud</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">record_csi.py → labelled CSV</p>
+</div>
+<div style="display:flex; gap:14px; align-items:stretch">
+<div class="card tint" style="width:230px; flex:none; padding:20px 22px; justify-content:center; gap:4px"><p class="kicker" style="margin:0">Learning</p><p class="small">offline, Python</p></div>
+<p class="step" style="flex:1; font-size:24px">Preprocess &amp; validate</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">3-s windows · 17 features</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">Train &amp; cross-validate</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step key" style="flex:1; font-size:24px">Saved model + DSS settings</p>
+</div>
+<div style="display:flex; gap:14px; align-items:stretch">
+<div class="card tint" style="width:230px; flex:none; padding:20px 22px; justify-content:center; gap:4px"><p class="kicker" style="margin:0">Serving</p><p class="small">online</p></div>
+<p class="step" style="flex:1; font-size:24px">Live serial or replay</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step key" style="flex:1; font-size:24px">Model → class probabilities</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step key" style="flex:1; font-size:24px">Decision support system</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step" style="flex:1; font-size:24px">FastAPI backend</p><x-shape kind="arrow-right" class="arrow"></x-shape>
+<p class="step out" style="flex:1; font-size:24px">Next.js dashboard</p>
+</div>
+</div>
+<div class="callout info" style="margin-top:36px"><x-icon name="Link"></x-icon><p class="txt">The serving layer loads the model trained offline. The same preprocessing and feature code runs in both layers, so live and offline results stay consistent.</p></div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>The system has three layers. Sensing: the hotspot and the ESP32 produce CSI lines over USB, which our recorder saves as labelled CSV files. Learning, offline: preprocessing, features, training and evaluation produce a saved model and DSS settings. Serving, online: the live monitor reads the serial port or replays a recording, applies the same model and the DSS, and a FastAPI backend serves the results to a Next.js dashboard. Blue boxes mark the core intelligence: the model and the DSS.</aside>
+</section>

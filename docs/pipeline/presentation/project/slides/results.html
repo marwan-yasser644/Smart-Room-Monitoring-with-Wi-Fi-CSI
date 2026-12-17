@@ -1,0 +1,28 @@
+<section id="results">
+<p class="kicker">11 · Machine-learning results</p>
+<h2>Occupancy is reliable; activity is harder</h2>
+<div class="body-top" style="display:grid; grid-template-columns:740px 1fr; gap:56px">
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:24px">
+<div class="card rise" style="--i:0; padding:28px"><p class="big blue">60.0%</p><p class="big-label">3-class accuracy</p><p class="small">± 12.5% · chance 33%</p></div>
+<div class="card rise" style="--i:1; padding:28px"><p class="big blue">0.561</p><p class="big-label">Macro-F1</p><p class="small">± 0.143 across folds</p></div>
+<div class="card rise" style="--i:2; padding:28px"><p class="big green">82.1%</p><p class="big-label">Empty vs. occupied</p><p class="small">window accuracy</p></div>
+<div class="card rise" style="--i:3; padding:28px"><p class="big">9 / 15</p><p class="big-label">Recordings correct</p><p class="small">by majority vote</p></div>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<p class="txt" style="font-weight:600; color:#12203A">Window accuracy by model · dashed line = chance (33%)</p>
+<div class="track" style="height:300px">
+<div style="position:absolute; left:0; bottom:100px; width:868px; height:0; border-top:3px dashed #687385"></div>
+<div class="vcol"><p class="vval">33.6%</p><div class="vbar base" style="height:101px"></div></div>
+<div class="vcol"><p class="vval">55.6%</p><div class="vbar" style="height:167px"></div></div>
+<div class="vcol"><p class="vval">54.6%</p><div class="vbar" style="height:164px"></div></div>
+<div class="vcol"><p class="vval" style="color:#2468C4">60.0%</p><div class="vbar sel" style="height:180px"></div></div>
+<div class="vcol"><p class="vval">60.1%</p><div class="vbar" style="height:180px"></div></div>
+</div>
+<div class="vlabs"><p class="vlab">Majority baseline</p><p class="vlab">Logistic regr.</p><p class="vlab">k-NN</p><p class="vlab" style="font-weight:700; color:#2468C4">RBF-SVM selected</p><p class="vlab">Random forest</p></div>
+</div>
+</div>
+<div class="callout" style="margin-top:28px"><x-icon name="Warning"></x-icon><p class="txt"><b>Main weakness:</b> person_moving is often confused with person_still. 44% of moving windows were predicted as still (next slide).</p></div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI · Out-of-fold results, recording-level 5-fold CV</p>
+<p class="pageno"></p>
+<aside>These are out-of-fold results, so every number comes from recordings the model did not see. Across three classes, 60.0% of windows are correct, plus or minus 12.5% between folds, against 33% chance. Macro-F1 is 0.561. Collapsing to empty versus occupied gives 82.1%. By majority vote, 9 of the 15 recordings are classified correctly. The SVM and the random forest are statistically tied; we selected the SVM using a rule fixed in advance. The main weakness is distinguishing moving from still, which we look at next.</aside>
+</section>

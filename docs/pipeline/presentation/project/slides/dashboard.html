@@ -1,0 +1,20 @@
+<section id="dashboard">
+<p class="kicker">15 · Implementation</p>
+<h2>Backend API and live dashboard</h2>
+<div class="body-top" style="display:grid; grid-template-columns:1fr 1fr; gap:48px">
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="figure-img" src="/_blob/1742f036646dfc2ee49e112d764b5f64" alt="Dashboard live monitor page replaying the person-still recording from 00:57 through its held-out model: current decision Person still, Stable, Occupied 95%, with smoothed class probabilities and the data-source panel." style="width:808px; height:505px; object-fit:contain">
+<p class="small"><b style="color:#12203A">Live monitor</b> replaying a recording through a model that never saw it.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px">
+<img class="figure-img" src="/_blob/906a3add23e9062f1cef85f157b6cef9" alt="Dashboard Model and evaluation page showing a warning about the small dataset, metric tiles (60.0% accuracy, macro-F1 0.56, 9/15 recordings, 82.1% occupancy) and the model comparison table." style="width:808px; height:505px; object-fit:contain">
+<p class="small"><b style="color:#12203A">Model &amp; evaluation</b> page with the real cross-validation results.</p>
+</div>
+</div>
+<div style="display:flex; gap:16px; margin-top:28px; flex-wrap:wrap">
+<p class="chip">FastAPI · Python</p><p class="chip">Next.js 16 + React 19</p><p class="chip">Live serial or replay input</p><p class="chip">Offline CSV analysis</p><p class="chip">55 automated tests passing</p>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI · Real screenshots of the running system</p>
+<p class="pageno"></p>
+<aside>The system is fully implemented in software. A FastAPI backend runs the model and the DSS and exposes the results; a Next.js and React dashboard polls it every second. On the left, the live monitor replays a recording through the cross-validation model that never saw it, so even the demo is honest; it reached Person still, stable and occupied. On the right, the evaluation page shows the real results. The pipeline, model, DSS and API are covered by 55 automated tests, all passing. These are real screenshots of the running system.</aside>
+</section>

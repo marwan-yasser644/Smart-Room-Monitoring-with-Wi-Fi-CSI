@@ -1,0 +1,15 @@
+<section id="signal">
+<p class="kicker">08 · Exploratory data analysis</p>
+<h2>What the real signal looks like</h2>
+<div class="body-top" style="display:grid; grid-template-columns:740px 1fr; gap:64px">
+<img class="figure-img" src="/_blob/06d9cbc95644867f84833f48cade4397" alt="Heatmaps of amplitude |H| over 20 seconds and 51 sub-carriers for one empty-room, one person-still and one person-moving recording; all three show frequent vertical stripes where every sub-carrier dips at once, and the moving recording shows slower changes in level." style="width:740px; height:606px; object-fit:contain">
+<div style="display:flex; flex-direction:column; gap:30px">
+<div style="display:flex; gap:22px; align-items:flex-start"><div class="badge"><x-icon name="Lightning"></x-icon></div><div style="display:flex; flex-direction:column; gap:6px"><h3>Sudden dips</h3><p class="txt">Single packets where all sub-carriers drop at once, most likely ESP32 gain control. Robust features ignore them.</p></div></div>
+<div style="display:flex; gap:22px; align-items:flex-start"><div class="badge moving"><x-icon name="Activity"></x-icon></div><div style="display:flex; flex-direction:column; gap:6px"><h3>Movement is slow</h3><p class="txt">Walking appears as level and shape changes over 0.2–2 s, not as packet-to-packet noise.</p></div></div>
+<div style="display:flex; gap:22px; align-items:flex-start"><div class="badge still"><x-icon name="Warning"></x-icon></div><div style="display:flex; flex-direction:column; gap:6px"><h3>Drift between recordings</h3><p class="txt">Absolute level and RSSI shift from recording to recording, whatever the class.</p></div></div>
+</div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI · Figure generated from the real recordings</p>
+<p class="pageno"></p>
+<aside>Before designing features we looked at the real signal. Each heatmap shows 20 seconds of one recording: time across, sub-carrier up, colour for amplitude. Three observations shaped the features: sudden single-packet dips caused by the ESP32's gain control, movement appearing as slower changes, and drift of the absolute level between recordings. These figures come straight from our data.</aside>
+</section>

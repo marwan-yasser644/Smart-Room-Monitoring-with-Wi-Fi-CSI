@@ -1,0 +1,3162 @@
+{
+  "generated_at": "2026-12-17T01:34:25",
+  "n_recordings": 15,
+  "n_windows": 865,
+  "windows_per_class": {
+    "empty_room": 291,
+    "person_still": 290,
+    "person_moving": 284
+  },
+  "folds": [
+    [
+      "empty_room_20261217_002127",
+      "person_still_20261217_002645",
+      "person_moving_20261217_002855"
+    ],
+    [
+      "empty_room_20261217_003556",
+      "person_still_20261217_003348",
+      "person_moving_20261217_003137"
+    ],
+    [
+      "empty_room_20261217_004342",
+      "person_still_20261217_005455",
+      "person_moving_20261217_003940"
+    ],
+    [
+      "empty_room_20261217_004747",
+      "person_still_20261217_005732",
+      "person_moving_20261217_010143"
+    ],
+    [
+      "empty_room_20261217_005149",
+      "person_still_20261217_005939",
+      "person_moving_20261217_010516"
+    ]
+  ],
+  "selected_model": "svm_rbf",
+  "selected_feature_set": "dynamic_only",
+  "selection_criterion": "highest mean fold macro-F1 (window level), baseline excluded",
+  "window_size_sensitivity": [
+    {
+      "window_size_packets": 200,
+      "n_windows": 880,
+      "fold_macro_f1_mean": 0.5740870459984284,
+      "fold_macro_f1_std": 0.14132825805322297,
+      "recording_accuracy": 0.6666666666666666,
+      "occupancy_window_accuracy": 0.8420454545454545
+    },
+    {
+      "window_size_packets": 300,
+      "n_windows": 865,
+      "fold_macro_f1_mean": 0.5614554160901893,
+      "fold_macro_f1_std": 0.1427202352125053,
+      "recording_accuracy": 0.6,
+      "occupancy_window_accuracy": 0.8208092485549133
+    },
+    {
+      "window_size_packets": 500,
+      "n_windows": 821,
+      "fold_macro_f1_mean": 0.5583510126758615,
+      "fold_macro_f1_std": 0.19387795392615986,
+      "recording_accuracy": 0.6666666666666666,
+      "occupancy_window_accuracy": 0.8233861144945189
+    }
+  ],
+  "confidence_vs_accuracy": [
+    {
+      "threshold": 0.0,
+      "class_coverage": 1.0,
+      "class_accuracy": 0.6,
+      "occupancy_coverage": 1.0,
+      "occupancy_accuracy": 0.8289017341040462
+    },
+    {
+      "threshold": 0.4,
+      "class_coverage": 0.9953757225433526,
+      "class_accuracy": 0.6027874564459931,
+      "occupancy_coverage": 1.0,
+      "occupancy_accuracy": 0.8289017341040462
+    },
+    {
+      "threshold": 0.5,
+      "class_coverage": 0.9872832369942196,
+      "class_accuracy": 0.6042154566744731,
+      "occupancy_coverage": 1.0,
+      "occupancy_accuracy": 0.8289017341040462
+    },
+    {
+      "threshold": 0.6,
+      "class_coverage": 0.6728323699421965,
+      "class_accuracy": 0.6357388316151202,
+      "occupancy_coverage": 0.9907514450867052,
+      "occupancy_accuracy": 0.8296382730455076
+    },
+    {
+      "threshold": 0.7,
+      "class_coverage": 0.15491329479768787,
+      "class_accuracy": 0.7985074626865671,
+      "occupancy_coverage": 0.7005780346820809,
+      "occupancy_accuracy": 0.8597359735973598
+    },
+    {
+      "threshold": 0.8,
+      "class_coverage": 0.0,
+      "class_accuracy": null,
+      "occupancy_coverage": 0.561849710982659,
+      "occupancy_accuracy": 0.8477366255144033
+    }
+  ],
+  "results": {
+    "majority_baseline": {
+      "all": {
+        "window_level": {
+          "accuracy": 0.33641618497109826,
+          "macro_f1": 0.16782006920415227,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.33641618497109826,
+              "recall": 1.0,
+              "f1": 0.5034602076124568,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              291,
+              0,
+              0
+            ],
+            [
+              290,
+              0,
+              0
+            ],
+            [
+              284,
+              0,
+              0
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.33641618497109826,
+        "occupancy_recording_accuracy": 0.3333333333333333,
+        "fold_accuracy_mean": 0.3364891518737672,
+        "fold_accuracy_std": 0.00631163708086786,
+        "fold_macro_f1_mean": 0.1678362573099415,
+        "fold_macro_f1_std": 0.002339181286549719,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.34911242603550297,
+            "macro_f1": 0.17251461988304095
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.16666666666666666,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            }
+          ]
+        }
+      },
+      "dynamic_only": {
+        "window_level": {
+          "accuracy": 0.33641618497109826,
+          "macro_f1": 0.16782006920415227,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.33641618497109826,
+              "recall": 1.0,
+              "f1": 0.5034602076124568,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              291,
+              0,
+              0
+            ],
+            [
+              290,
+              0,
+              0
+            ],
+            [
+              284,
+              0,
+              0
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.33641618497109826,
+        "occupancy_recording_accuracy": 0.3333333333333333,
+        "fold_accuracy_mean": 0.3364891518737672,
+        "fold_accuracy_std": 0.00631163708086786,
+        "fold_macro_f1_mean": 0.1678362573099415,
+        "fold_macro_f1_std": 0.002339181286549719,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.34911242603550297,
+            "macro_f1": 0.17251461988304095
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.16666666666666666
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.16666666666666666,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 1.0,
+                "person_still": 0.0,
+                "person_moving": 0.0
+              }
+            }
+          ]
+        }
+      }
+    },
+    "logistic_regression": {
+      "all": {
+        "window_level": {
+          "accuracy": 0.4982658959537572,
+          "macro_f1": 0.498320095874853,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.5793991416309013,
+              "recall": 0.4639175257731959,
+              "f1": 0.5152671755725191,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.45179063360881544,
+              "recall": 0.5655172413793104,
+              "f1": 0.5022970903522205,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.49070631970260226,
+              "recall": 0.4647887323943662,
+              "f1": 0.47739602169981915,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              135,
+              94,
+              62
+            ],
+            [
+              51,
+              164,
+              75
+            ],
+            [
+              47,
+              105,
+              132
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.7063583815028902,
+        "occupancy_recording_accuracy": 0.6666666666666666,
+        "fold_accuracy_mean": 0.49723865877712037,
+        "fold_accuracy_std": 0.16873379942288072,
+        "fold_macro_f1_mean": 0.4300651965732921,
+        "fold_macro_f1_std": 0.2089750433009683,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.31952662721893493,
+            "macro_f1": 0.18015320508022056
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.28160919540229884,
+            "macro_f1": 0.18245967741935484
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.6494252873563219,
+            "macro_f1": 0.6102015832462354
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.5402298850574713,
+            "macro_f1": 0.5120294909768593
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.6954022988505747,
+            "macro_f1": 0.6654820261437908
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.46296296296296297,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.42857142857142855,
+              "recall": 0.6,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "person_moving",
+              "window_accuracy": 0.03389830508474576,
+              "mean_proba": {
+                "empty_room": 0.034,
+                "person_still": 0.0,
+                "person_moving": 0.966
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.077,
+                "person_still": 0.562,
+                "person_moving": 0.361
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.789,
+                "person_still": 0.205,
+                "person_moving": 0.007
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.369,
+                "person_still": 0.599,
+                "person_moving": 0.032
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.995,
+                "person_still": 0.003,
+                "person_moving": 0.002
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.006,
+                "person_still": 0.005,
+                "person_moving": 0.99
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8275862068965517,
+              "mean_proba": {
+                "empty_room": 0.185,
+                "person_still": 0.739,
+                "person_moving": 0.076
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "empty_room",
+              "window_accuracy": 0.22413793103448276,
+              "mean_proba": {
+                "empty_room": 0.46,
+                "person_still": 0.265,
+                "person_moving": 0.275
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.01,
+                "person_still": 0.925,
+                "person_moving": 0.065
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.7758620689655172,
+              "mean_proba": {
+                "empty_room": 0.076,
+                "person_still": 0.672,
+                "person_moving": 0.253
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.0,
+                "person_still": 0.0,
+                "person_moving": 1.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.017241379310344827,
+              "mean_proba": {
+                "empty_room": 0.427,
+                "person_still": 0.483,
+                "person_moving": 0.09
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.7413793103448276,
+              "mean_proba": {
+                "empty_room": 0.162,
+                "person_still": 0.103,
+                "person_moving": 0.734
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.083,
+                "person_still": 0.57,
+                "person_moving": 0.347
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.114,
+                "person_still": 0.481,
+                "person_moving": 0.404
+              }
+            }
+          ]
+        }
+      },
+      "dynamic_only": {
+        "window_level": {
+          "accuracy": 0.5549132947976878,
+          "macro_f1": 0.5547169379028954,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.5827338129496403,
+              "recall": 0.5567010309278351,
+              "f1": 0.5694200351493849,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.488,
+              "recall": 0.6310344827586207,
+              "f1": 0.5503759398496241,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.6367924528301887,
+              "recall": 0.4753521126760563,
+              "f1": 0.5443548387096774,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              162,
+              106,
+              23
+            ],
+            [
+              53,
+              183,
+              54
+            ],
+            [
+              63,
+              86,
+              135
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.7167630057803468,
+        "occupancy_recording_accuracy": 0.8,
+        "fold_accuracy_mean": 0.5555668911106577,
+        "fold_accuracy_std": 0.15327943276042916,
+        "fold_macro_f1_mean": 0.505196500641401,
+        "fold_macro_f1_std": 0.1863216458245738,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.6686390532544378,
+            "macro_f1": 0.6539909114123873
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3448275862068966,
+            "macro_f1": 0.2412354179919359
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.5402298850574713,
+            "macro_f1": 0.4821951416061531
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.4482758620689655,
+            "macro_f1": 0.3849537037037037
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.7758620689655172,
+            "macro_f1": 0.7636073284928248
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.7333333333333333,
+          "macro_f1": 0.7313131313131315,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.75,
+              "recall": 0.6,
+              "f1": 0.6666666666666666,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.6666666666666666,
+              "recall": 0.8,
+              "f1": 0.7272727272727273,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1": 0.8,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.7966101694915254,
+              "mean_proba": {
+                "empty_room": 0.597,
+                "person_still": 0.173,
+                "person_moving": 0.23
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.05172413793103448,
+              "mean_proba": {
+                "empty_room": 0.171,
+                "person_still": 0.45,
+                "person_moving": 0.379
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9310344827586207,
+              "mean_proba": {
+                "empty_room": 0.747,
+                "person_still": 0.228,
+                "person_moving": 0.025
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.032,
+                "person_still": 0.83,
+                "person_moving": 0.137
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.769,
+                "person_still": 0.1,
+                "person_moving": 0.131
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.39655172413793105,
+              "mean_proba": {
+                "empty_room": 0.278,
+                "person_still": 0.385,
+                "person_moving": 0.337
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9482758620689655,
+              "mean_proba": {
+                "empty_room": 0.097,
+                "person_still": 0.783,
+                "person_moving": 0.12
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.13793103448275862,
+              "mean_proba": {
+                "empty_room": 0.354,
+                "person_still": 0.193,
+                "person_moving": 0.454
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8448275862068966,
+              "mean_proba": {
+                "empty_room": 0.156,
+                "person_still": 0.596,
+                "person_moving": 0.247
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8275862068965517,
+              "mean_proba": {
+                "empty_room": 0.18,
+                "person_still": 0.586,
+                "person_moving": 0.234
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.8269230769230769,
+              "mean_proba": {
+                "empty_room": 0.042,
+                "person_still": 0.108,
+                "person_moving": 0.85
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.034482758620689655,
+              "mean_proba": {
+                "empty_room": 0.424,
+                "person_still": 0.431,
+                "person_moving": 0.145
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.5517241379310345,
+              "mean_proba": {
+                "empty_room": 0.423,
+                "person_still": 0.046,
+                "person_moving": 0.531
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.5,
+              "mean_proba": {
+                "empty_room": 0.182,
+                "person_still": 0.411,
+                "person_moving": 0.407
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.5,
+              "mean_proba": {
+                "empty_room": 0.131,
+                "person_still": 0.402,
+                "person_moving": 0.467
+              }
+            }
+          ]
+        }
+      }
+    },
+    "knn_k15": {
+      "all": {
+        "window_level": {
+          "accuracy": 0.5387283236994219,
+          "macro_f1": 0.5312599434984964,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.7176470588235294,
+              "recall": 0.6288659793814433,
+              "f1": 0.6703296703296703,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.4753694581280788,
+              "recall": 0.6655172413793103,
+              "f1": 0.5545977011494253,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.4411764705882353,
+              "recall": 0.31690140845070425,
+              "f1": 0.36885245901639346,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              183,
+              83,
+              25
+            ],
+            [
+              8,
+              193,
+              89
+            ],
+            [
+              64,
+              130,
+              90
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.791907514450867,
+        "occupancy_recording_accuracy": 0.8666666666666667,
+        "fold_accuracy_mean": 0.539712983744814,
+        "fold_accuracy_std": 0.14655013608631504,
+        "fold_macro_f1_mean": 0.47285710409538273,
+        "fold_macro_f1_std": 0.18658837658070054,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.7100591715976331,
+            "macro_f1": 0.6825535575535575
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.4885057471264368,
+            "macro_f1": 0.40339830084957523
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.47126436781609193,
+            "macro_f1": 0.4672929191944852
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.3275862068965517,
+            "macro_f1": 0.1645021645021645
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.7011494252873564,
+            "macro_f1": 0.6465385783771312
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.6,
+          "macro_f1": 0.5966329966329966,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1": 0.8,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.5,
+              "recall": 0.6,
+              "f1": 0.5454545454545454,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.864406779661017,
+              "mean_proba": {
+                "empty_room": 0.679,
+                "person_still": 0.0,
+                "person_moving": 0.321
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.5344827586206896,
+              "mean_proba": {
+                "empty_room": 0.476,
+                "person_still": 0.399,
+                "person_moving": 0.125
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.7586206896551724,
+              "mean_proba": {
+                "empty_room": 0.49,
+                "person_still": 0.26,
+                "person_moving": 0.251
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.133,
+                "person_still": 0.867,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.903,
+                "person_still": 0.084,
+                "person_moving": 0.013
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.143,
+                "person_still": 0.338,
+                "person_moving": 0.52
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9310344827586207,
+              "mean_proba": {
+                "empty_room": 0.005,
+                "person_still": 0.828,
+                "person_moving": 0.168
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.15517241379310345,
+              "mean_proba": {
+                "empty_room": 0.117,
+                "person_still": 0.22,
+                "person_moving": 0.663
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.0,
+                "person_still": 0.833,
+                "person_moving": 0.167
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9482758620689655,
+              "mean_proba": {
+                "empty_room": 0.016,
+                "person_still": 0.854,
+                "person_moving": 0.13
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.9807692307692307,
+              "mean_proba": {
+                "empty_room": 0.003,
+                "person_still": 0.027,
+                "person_moving": 0.971
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.908,
+                "person_still": 0.04,
+                "person_moving": 0.052
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.5,
+              "mean_proba": {
+                "empty_room": 0.085,
+                "person_still": 0.433,
+                "person_moving": 0.482
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.005,
+                "person_still": 0.995,
+                "person_moving": 0.0
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.1724137931034483,
+              "mean_proba": {
+                "empty_room": 0.052,
+                "person_still": 0.695,
+                "person_moving": 0.253
+              }
+            }
+          ]
+        }
+      },
+      "dynamic_only": {
+        "window_level": {
+          "accuracy": 0.545664739884393,
+          "macro_f1": 0.536294971411562,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.7434944237918215,
+              "recall": 0.6872852233676976,
+              "f1": 0.7142857142857143,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.45965770171149145,
+              "recall": 0.6482758620689655,
+              "f1": 0.5379113018597997,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.44919786096256686,
+              "recall": 0.29577464788732394,
+              "f1": 0.35668789808917195,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              200,
+              61,
+              30
+            ],
+            [
+              29,
+              188,
+              73
+            ],
+            [
+              40,
+              160,
+              84
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.815028901734104,
+        "occupancy_recording_accuracy": 0.8666666666666667,
+        "fold_accuracy_mean": 0.5462694688158879,
+        "fold_accuracy_std": 0.12848938770236634,
+        "fold_macro_f1_mean": 0.5015624680188956,
+        "fold_macro_f1_std": 0.14572023148436503,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.650887573964497,
+            "macro_f1": 0.6363304093567251
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3275862068965517,
+            "macro_f1": 0.27118064330037955
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.5689655172413793,
+            "macro_f1": 0.5267758814656599
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.4942528735632184,
+            "macro_f1": 0.4106280193236715
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.6896551724137931,
+            "macro_f1": 0.6628973866480415
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.6,
+          "macro_f1": 0.6071428571428571,
+          "per_class": {
+            "empty_room": {
+              "precision": 1.0,
+              "recall": 0.6,
+              "f1": 0.75,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.4444444444444444,
+              "recall": 0.8,
+              "f1": 0.5714285714285714,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.6666666666666666,
+              "recall": 0.4,
+              "f1": 0.5,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.8813559322033898,
+              "mean_proba": {
+                "empty_room": 0.854,
+                "person_still": 0.003,
+                "person_moving": 0.142
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.13793103448275862,
+              "mean_proba": {
+                "empty_room": 0.122,
+                "person_still": 0.516,
+                "person_moving": 0.362
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.947,
+                "person_still": 0.013,
+                "person_moving": 0.04
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.4482758620689655,
+              "mean_proba": {
+                "empty_room": 0.337,
+                "person_still": 0.463,
+                "person_moving": 0.2
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9655172413793104,
+              "mean_proba": {
+                "empty_room": 0.84,
+                "person_still": 0.062,
+                "person_moving": 0.098
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.41379310344827586,
+              "mean_proba": {
+                "empty_room": 0.252,
+                "person_still": 0.398,
+                "person_moving": 0.351
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.7586206896551724,
+              "mean_proba": {
+                "empty_room": 0.0,
+                "person_still": 0.694,
+                "person_moving": 0.306
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.22413793103448276,
+              "mean_proba": {
+                "empty_room": 0.286,
+                "person_still": 0.232,
+                "person_moving": 0.482
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.008,
+                "person_still": 0.753,
+                "person_moving": 0.239
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8448275862068966,
+              "mean_proba": {
+                "empty_room": 0.034,
+                "person_still": 0.754,
+                "person_moving": 0.211
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.6538461538461539,
+              "mean_proba": {
+                "empty_room": 0.088,
+                "person_still": 0.226,
+                "person_moving": 0.686
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.08620689655172414,
+              "mean_proba": {
+                "empty_room": 0.218,
+                "person_still": 0.516,
+                "person_moving": 0.266
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.4827586206896552,
+              "mean_proba": {
+                "empty_room": 0.246,
+                "person_still": 0.311,
+                "person_moving": 0.443
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.034482758620689655,
+              "mean_proba": {
+                "empty_room": 0.234,
+                "person_still": 0.621,
+                "person_moving": 0.145
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.25862068965517243,
+              "mean_proba": {
+                "empty_room": 0.077,
+                "person_still": 0.6,
+                "person_moving": 0.323
+              }
+            }
+          ]
+        }
+      }
+    },
+    "svm_rbf": {
+      "all": {
+        "window_level": {
+          "accuracy": 0.49479768786127165,
+          "macro_f1": 0.4929069284760465,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.5990566037735849,
+              "recall": 0.436426116838488,
+              "f1": 0.5049701789264414,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.44836272040302266,
+              "recall": 0.6137931034482759,
+              "f1": 0.5181950509461426,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.48046875,
+              "recall": 0.43309859154929575,
+              "f1": 0.45555555555555555,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              127,
+              119,
+              45
+            ],
+            [
+              24,
+              178,
+              88
+            ],
+            [
+              61,
+              100,
+              123
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.7121387283236994,
+        "occupancy_recording_accuracy": 0.7333333333333333,
+        "fold_accuracy_mean": 0.49443650955587304,
+        "fold_accuracy_std": 0.14899375412088442,
+        "fold_macro_f1_mean": 0.4278623036023642,
+        "fold_macro_f1_std": 0.18525772030859133,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.4319526627218935,
+            "macro_f1": 0.3414848557500199
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.5114942528735632,
+            "macro_f1": 0.4329842416532255
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.4482758620689655,
+            "macro_f1": 0.4380207656045017
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.3160919540229885,
+            "macro_f1": 0.17925925925925926
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.764367816091954,
+            "macro_f1": 0.7475623957448146
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.4666666666666666,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.6666666666666666,
+              "recall": 0.4,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.42857142857142855,
+              "recall": 0.6,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.4,
+              "recall": 0.4,
+              "f1": 0.4,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "person_moving",
+              "window_accuracy": 0.3559322033898305,
+              "mean_proba": {
+                "empty_room": 0.387,
+                "person_still": 0.002,
+                "person_moving": 0.612
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.5344827586206896,
+              "mean_proba": {
+                "empty_room": 0.456,
+                "person_still": 0.341,
+                "person_moving": 0.203
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.25862068965517243,
+              "mean_proba": {
+                "empty_room": 0.349,
+                "person_still": 0.636,
+                "person_moving": 0.015
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.034482758620689655,
+              "mean_proba": {
+                "empty_room": 0.114,
+                "person_still": 0.883,
+                "person_moving": 0.003
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.762,
+                "person_still": 0.073,
+                "person_moving": 0.165
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.116,
+                "person_still": 0.038,
+                "person_moving": 0.845
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.045,
+                "person_still": 0.71,
+                "person_moving": 0.245
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.29310344827586204,
+              "mean_proba": {
+                "empty_room": 0.281,
+                "person_still": 0.358,
+                "person_moving": 0.361
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9137931034482759,
+              "mean_proba": {
+                "empty_room": 0.001,
+                "person_still": 0.783,
+                "person_moving": 0.217
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8793103448275862,
+              "mean_proba": {
+                "empty_room": 0.025,
+                "person_still": 0.672,
+                "person_moving": 0.304
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.101,
+                "person_still": 0.003,
+                "person_moving": 0.897
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "empty_room",
+              "window_accuracy": 0.017241379310344827,
+              "mean_proba": {
+                "empty_room": 0.699,
+                "person_still": 0.073,
+                "person_moving": 0.228
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.7931034482758621,
+              "mean_proba": {
+                "empty_room": 0.064,
+                "person_still": 0.343,
+                "person_moving": 0.594
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.038,
+                "person_still": 0.935,
+                "person_moving": 0.026
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.41379310344827586,
+              "mean_proba": {
+                "empty_room": 0.067,
+                "person_still": 0.443,
+                "person_moving": 0.49
+              }
+            }
+          ]
+        }
+      },
+      "dynamic_only": {
+        "window_level": {
+          "accuracy": 0.6,
+          "macro_f1": 0.6017628509402161,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.7635658914728682,
+              "recall": 0.6769759450171822,
+              "f1": 0.7176684881602914,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.4832904884318766,
+              "recall": 0.6482758620689655,
+              "f1": 0.5537555228276878,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.6146788990825688,
+              "recall": 0.47183098591549294,
+              "f1": 0.5338645418326693,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              197,
+              76,
+              18
+            ],
+            [
+              36,
+              188,
+              66
+            ],
+            [
+              25,
+              125,
+              134
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.8208092485549133,
+        "occupancy_recording_accuracy": 0.8666666666666667,
+        "fold_accuracy_mean": 0.6004964973134734,
+        "fold_accuracy_std": 0.1251228035754956,
+        "fold_macro_f1_mean": 0.5614554160901893,
+        "fold_macro_f1_std": 0.1427202352125053,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.6863905325443787,
+            "macro_f1": 0.6685122869333395
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.41954022988505746,
+            "macro_f1": 0.35387978142076504
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.6436781609195402,
+            "macro_f1": 0.5891737891737892
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.4942528735632184,
+            "macro_f1": 0.4497369878183832
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.7586206896551724,
+            "macro_f1": 0.7459742351046699
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.6,
+          "macro_f1": 0.6071428571428571,
+          "per_class": {
+            "empty_room": {
+              "precision": 1.0,
+              "recall": 0.6,
+              "f1": 0.75,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.4444444444444444,
+              "recall": 0.8,
+              "f1": 0.5714285714285714,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.6666666666666666,
+              "recall": 0.4,
+              "f1": 0.5,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.8813559322033898,
+              "mean_proba": {
+                "empty_room": 0.613,
+                "person_still": 0.137,
+                "person_moving": 0.25
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.10344827586206896,
+              "mean_proba": {
+                "empty_room": 0.157,
+                "person_still": 0.494,
+                "person_moving": 0.35
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.735,
+                "person_still": 0.095,
+                "person_moving": 0.17
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.41379310344827586,
+              "mean_proba": {
+                "empty_room": 0.403,
+                "person_still": 0.471,
+                "person_moving": 0.125
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.629,
+                "person_still": 0.154,
+                "person_moving": 0.217
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.39655172413793105,
+              "mean_proba": {
+                "empty_room": 0.306,
+                "person_still": 0.375,
+                "person_moving": 0.318
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.896551724137931,
+              "mean_proba": {
+                "empty_room": 0.059,
+                "person_still": 0.596,
+                "person_moving": 0.345
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.1724137931034483,
+              "mean_proba": {
+                "empty_room": 0.317,
+                "person_still": 0.235,
+                "person_moving": 0.448
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9310344827586207,
+              "mean_proba": {
+                "empty_room": 0.044,
+                "person_still": 0.64,
+                "person_moving": 0.316
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8448275862068966,
+              "mean_proba": {
+                "empty_room": 0.123,
+                "person_still": 0.541,
+                "person_moving": 0.336
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.7884615384615384,
+              "mean_proba": {
+                "empty_room": 0.16,
+                "person_still": 0.322,
+                "person_moving": 0.518
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.25862068965517243,
+              "mean_proba": {
+                "empty_room": 0.294,
+                "person_still": 0.411,
+                "person_moving": 0.295
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.7586206896551724,
+              "mean_proba": {
+                "empty_room": 0.177,
+                "person_still": 0.285,
+                "person_moving": 0.538
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.13793103448275862,
+              "mean_proba": {
+                "empty_room": 0.196,
+                "person_still": 0.565,
+                "person_moving": 0.239
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.4482758620689655,
+              "mean_proba": {
+                "empty_room": 0.128,
+                "person_still": 0.446,
+                "person_moving": 0.426
+              }
+            }
+          ]
+        }
+      }
+    },
+    "random_forest": {
+      "all": {
+        "window_level": {
+          "accuracy": 0.4936416184971098,
+          "macro_f1": 0.5047907317759331,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.896551724137931,
+              "recall": 0.44673539518900346,
+              "f1": 0.5963302752293578,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.3833718244803695,
+              "recall": 0.5724137931034483,
+              "f1": 0.45919778699861685,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.4564459930313589,
+              "recall": 0.4612676056338028,
+              "f1": 0.45884413309982486,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              130,
+              116,
+              45
+            ],
+            [
+              13,
+              166,
+              111
+            ],
+            [
+              2,
+              151,
+              131
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.7965317919075144,
+        "occupancy_recording_accuracy": 0.8,
+        "fold_accuracy_mean": 0.49325307760321024,
+        "fold_accuracy_std": 0.25326173664930535,
+        "fold_macro_f1_mean": 0.4290482630825835,
+        "fold_macro_f1_std": 0.28712381164442097,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.4260355029585799,
+            "macro_f1": 0.37006781551069096
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3275862068965517,
+            "macro_f1": 0.1645021645021645
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.735632183908046,
+            "macro_f1": 0.7040220948657573
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.14942528735632185,
+            "macro_f1": 0.09142146098667837
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.8275862068965517,
+            "macro_f1": 0.8152277795476266
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.4,
+          "macro_f1": 0.4227994227994228,
+          "per_class": {
+            "empty_room": {
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714285714285714,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.2857142857142857,
+              "recall": 0.4,
+              "f1": 0.3333333333333333,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.3333333333333333,
+              "recall": 0.4,
+              "f1": 0.36363636363636365,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "person_moving",
+              "window_accuracy": 0.23728813559322035,
+              "mean_proba": {
+                "empty_room": 0.32,
+                "person_still": 0.083,
+                "person_moving": 0.597
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.275,
+                "person_still": 0.522,
+                "person_moving": 0.202
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.595,
+                "person_still": 0.314,
+                "person_moving": 0.09
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.186,
+                "person_still": 0.746,
+                "person_moving": 0.068
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.738,
+                "person_still": 0.15,
+                "person_moving": 0.112
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.13793103448275862,
+              "mean_proba": {
+                "empty_room": 0.141,
+                "person_still": 0.221,
+                "person_moving": 0.637
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.109,
+                "person_still": 0.608,
+                "person_moving": 0.284
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.181,
+                "person_still": 0.376,
+                "person_moving": 0.444
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.43103448275862066,
+              "mean_proba": {
+                "empty_room": 0.034,
+                "person_still": 0.458,
+                "person_moving": 0.508
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.044,
+                "person_still": 0.812,
+                "person_moving": 0.144
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.9615384615384616,
+              "mean_proba": {
+                "empty_room": 0.04,
+                "person_still": 0.047,
+                "person_moving": 0.913
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.0,
+              "mean_proba": {
+                "empty_room": 0.273,
+                "person_still": 0.484,
+                "person_moving": 0.243
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.896551724137931,
+              "mean_proba": {
+                "empty_room": 0.134,
+                "person_still": 0.181,
+                "person_moving": 0.685
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.017241379310344827,
+              "mean_proba": {
+                "empty_room": 0.027,
+                "person_still": 0.845,
+                "person_moving": 0.128
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.4827586206896552,
+              "mean_proba": {
+                "empty_room": 0.039,
+                "person_still": 0.433,
+                "person_moving": 0.528
+              }
+            }
+          ]
+        }
+      },
+      "dynamic_only": {
+        "window_level": {
+          "accuracy": 0.6011560693641619,
+          "macro_f1": 0.6058554581884182,
+          "per_class": {
+            "empty_room": {
+              "precision": 0.8340248962655602,
+              "recall": 0.6907216494845361,
+              "f1": 0.7556390977443609,
+              "support": 291
+            },
+            "person_still": {
+              "precision": 0.4891304347826087,
+              "recall": 0.6206896551724138,
+              "f1": 0.547112462006079,
+              "support": 290
+            },
+            "person_moving": {
+              "precision": 0.54296875,
+              "recall": 0.4894366197183099,
+              "f1": 0.5148148148148148,
+              "support": 284
+            }
+          },
+          "confusion_matrix": [
+            [
+              201,
+              65,
+              25
+            ],
+            [
+              18,
+              180,
+              92
+            ],
+            [
+              22,
+              123,
+              139
+            ]
+          ]
+        },
+        "occupancy_window_accuracy": 0.8497109826589595,
+        "occupancy_recording_accuracy": 0.9333333333333333,
+        "fold_accuracy_mean": 0.6014418826089913,
+        "fold_accuracy_std": 0.11927264334443138,
+        "fold_macro_f1_mean": 0.5607080065183704,
+        "fold_macro_f1_std": 0.15623357539048463,
+        "folds": [
+          {
+            "test_recordings": [
+              "empty_room_20261217_002127",
+              "person_still_20261217_002645",
+              "person_moving_20261217_002855"
+            ],
+            "accuracy": 0.650887573964497,
+            "macro_f1": 0.6271091366342372
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_003556",
+              "person_still_20261217_003348",
+              "person_moving_20261217_003137"
+            ],
+            "accuracy": 0.3850574712643678,
+            "macro_f1": 0.2763818672059319
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004342",
+              "person_still_20261217_005455",
+              "person_moving_20261217_003940"
+            ],
+            "accuracy": 0.5977011494252874,
+            "macro_f1": 0.5357794361525704
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_004747",
+              "person_still_20261217_005732",
+              "person_moving_20261217_010143"
+            ],
+            "accuracy": 0.6264367816091954,
+            "macro_f1": 0.6243255295429209
+          },
+          {
+            "test_recordings": [
+              "empty_room_20261217_005149",
+              "person_still_20261217_005939",
+              "person_moving_20261217_010516"
+            ],
+            "accuracy": 0.7471264367816092,
+            "macro_f1": 0.7399440630561912
+          }
+        ],
+        "recording_level": {
+          "accuracy": 0.6,
+          "macro_f1": 0.611111111111111,
+          "per_class": {
+            "empty_room": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.8888888888888888,
+              "support": 5
+            },
+            "person_still": {
+              "precision": 0.42857142857142855,
+              "recall": 0.6,
+              "f1": 0.5,
+              "support": 5
+            },
+            "person_moving": {
+              "precision": 0.5,
+              "recall": 0.4,
+              "f1": 0.4444444444444444,
+              "support": 5
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              1,
+              0
+            ],
+            [
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              2
+            ]
+          ],
+          "recordings": [
+            {
+              "recording_id": "empty_room_20261217_002127",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.7796610169491526,
+              "mean_proba": {
+                "empty_room": 0.581,
+                "person_still": 0.056,
+                "person_moving": 0.363
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_003556",
+              "true": "empty_room",
+              "predicted": "person_still",
+              "window_accuracy": 0.10344827586206896,
+              "mean_proba": {
+                "empty_room": 0.245,
+                "person_still": 0.586,
+                "person_moving": 0.169
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004342",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 1.0,
+              "mean_proba": {
+                "empty_room": 0.877,
+                "person_still": 0.052,
+                "person_moving": 0.071
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_004747",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.5862068965517241,
+              "mean_proba": {
+                "empty_room": 0.359,
+                "person_still": 0.337,
+                "person_moving": 0.303
+              }
+            },
+            {
+              "recording_id": "empty_room_20261217_005149",
+              "true": "empty_room",
+              "predicted": "empty_room",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.714,
+                "person_still": 0.159,
+                "person_moving": 0.127
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_002645",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.3103448275862069,
+              "mean_proba": {
+                "empty_room": 0.221,
+                "person_still": 0.334,
+                "person_moving": 0.444
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_003348",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.9827586206896551,
+              "mean_proba": {
+                "empty_room": 0.05,
+                "person_still": 0.747,
+                "person_moving": 0.203
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005455",
+              "true": "person_still",
+              "predicted": "person_moving",
+              "window_accuracy": 0.1206896551724138,
+              "mean_proba": {
+                "empty_room": 0.18,
+                "person_still": 0.243,
+                "person_moving": 0.577
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005732",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8793103448275862,
+              "mean_proba": {
+                "empty_room": 0.082,
+                "person_still": 0.655,
+                "person_moving": 0.264
+              }
+            },
+            {
+              "recording_id": "person_still_20261217_005939",
+              "true": "person_still",
+              "predicted": "person_still",
+              "window_accuracy": 0.8103448275862069,
+              "mean_proba": {
+                "empty_room": 0.066,
+                "person_still": 0.706,
+                "person_moving": 0.228
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_002855",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.8846153846153846,
+              "mean_proba": {
+                "empty_room": 0.055,
+                "person_still": 0.106,
+                "person_moving": 0.839
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003137",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.06896551724137931,
+              "mean_proba": {
+                "empty_room": 0.212,
+                "person_still": 0.593,
+                "person_moving": 0.195
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_003940",
+              "true": "person_moving",
+              "predicted": "person_moving",
+              "window_accuracy": 0.6724137931034483,
+              "mean_proba": {
+                "empty_room": 0.228,
+                "person_still": 0.153,
+                "person_moving": 0.619
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010143",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.41379310344827586,
+              "mean_proba": {
+                "empty_room": 0.084,
+                "person_still": 0.558,
+                "person_moving": 0.358
+              }
+            },
+            {
+              "recording_id": "person_moving_20261217_010516",
+              "true": "person_moving",
+              "predicted": "person_still",
+              "window_accuracy": 0.4482758620689655,
+              "mean_proba": {
+                "empty_room": 0.057,
+                "person_still": 0.47,
+                "person_moving": 0.473
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<section id="dsseval">
+<p class="kicker">14 · DSS evaluation</p>
+<h2>Before vs. after the DSS</h2>
+<div class="body-top" style="display:grid; grid-template-columns:1fr 520px; gap:56px">
+<div style="display:flex; flex-direction:column; gap:22px">
+<div style="display:flex; gap:28px"><div style="display:flex; gap:10px; align-items:center"><div style="width:28px; height:16px; border-radius:8px; background:#B7C0CD"></div><p class="small">Model alone</p></div><div style="display:flex; gap:10px; align-items:center"><div style="width:28px; height:16px; border-radius:8px; background:#2468C4"></div><p class="small">With DSS</p></div></div>
+<div style="display:flex; flex-direction:column; gap:8px">
+<p class="txt" style="font-weight:600; color:#12203A">Reported states that are correct (higher is better)</p>
+<div class="hrow"><p class="hlab">Model alone</p><div class="htrack"><div class="hbar before" style="width:60.4%"></div></div><p class="hval">60.4%</p></div>
+<div class="hrow"><p class="hlab">With DSS</p><div class="htrack"><div class="hbar after" style="width:80.1%"></div></div><p class="hval" style="color:#2468C4">80.1%</p></div>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px">
+<p class="txt" style="font-weight:600; color:#12203A">Windows showing a wrong state (lower is better)</p>
+<div class="hrow"><p class="hlab">Model alone</p><div class="htrack"><div class="hbar before" style="width:39.1%"></div></div><p class="hval">39.1%</p></div>
+<div class="hrow"><p class="hlab">With DSS</p><div class="htrack"><div class="hbar after" style="width:8.7%"></div></div><p class="hval" style="color:#2468C4">8.7%</p></div>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px">
+<p class="txt" style="font-weight:600; color:#12203A">State changes per minute (lower is better)</p>
+<div class="hrow"><p class="hlab">Model alone</p><div class="htrack"><div class="hbar before" style="width:94.6%"></div></div><p class="hval">11.35</p></div>
+<div class="hrow"><p class="hlab">With DSS</p><div class="htrack"><div class="hbar after" style="width:5.3%"></div></div><p class="hval" style="color:#2468C4">0.64</p></div>
+</div>
+<div style="display:flex; flex-direction:column; gap:8px">
+<p class="txt" style="font-weight:600; color:#12203A">Windows with a decision (the cost)</p>
+<div class="hrow"><p class="hlab">Model alone</p><div class="htrack"><div class="hbar before" style="width:98.7%"></div></div><p class="hval">98.7%</p></div>
+<div class="hrow"><p class="hlab">With DSS</p><div class="htrack"><div class="hbar after" style="width:43.6%"></div></div><p class="hval" style="color:#2468C4">43.6%</p></div>
+</div>
+</div>
+<div class="card tint" style="gap:16px; align-self:start">
+<div class="badge" style="background:#FFFFFF"><x-icon name="Trust"></x-icon></div>
+<h3>More conservative by design</h3>
+<p class="big blue" style="font-size:64px">56%</p>
+<p class="txt">of windows get no decision (uncertain or warming up) instead of a confident guess.</p>
+<p class="small">Replay of out-of-fold probabilities. “Model alone” = threshold 0.5, no smoothing, no confirmation. Settings were chosen on the same 15 recordings, so results are mildly optimistic.</p>
+</div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>To evaluate the DSS honestly we replayed each recording's held-out probabilities through it in time order. Compared with using the model alone, the states the DSS reports are correct 80.1% of the time instead of 60.4%; wrong states drop from 39.1% to 8.7% of windows; and the display changes state 0.64 times per minute instead of 11.35. The price is coverage: the DSS gives a decision in only 43.6% of windows and says uncertain in the rest. For a monitoring system this is the right trade-off: fewer, more reliable decisions. Note the settings were chosen on the same 15 recordings.</aside>
+</section>

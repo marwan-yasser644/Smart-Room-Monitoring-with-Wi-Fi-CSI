@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Segoe UI, system-ui, sans-serif">
+  <title>Smart Room Monitoring - system architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52514e"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#c3c2b7;stroke-width:1.5}
+      .hw{fill:#eaf2fc;stroke:#2a78d6}
+      .ml{fill:#fdeee7;stroke:#eb6834}
+      .dss{fill:#e6f6ef;stroke:#1baf7a}
+      .t{font-size:15px;font-weight:700;fill:#0b0b0b}
+      .s{font-size:12.5px;fill:#52514e}
+      .lane{font-size:12px;font-weight:700;fill:#898781;letter-spacing:.08em}
+      .arr{stroke:#52514e;stroke-width:1.6;fill:none;marker-end:url(#a)}
+      .dash{stroke-dasharray:5 4}
+    </style>
+  </defs>
+  <rect width="1200" height="640" fill="#fcfcfb"/>
+
+  <text class="lane" x="30" y="34">HARDWARE (unchanged)</text>
+  <text class="lane" x="160" y="216">OFFLINE PIPELINE  (python -m csi_pipeline.&lt;step&gt;)</text>
+  <text class="lane" x="30" y="444">ONLINE SYSTEM</text>
+
+  <!-- hardware -->
+  <rect class="box hw" x="30" y="48" width="230" height="120" rx="10"/>
+  <text class="t" x="45" y="76">Wi-Fi hotspot</text>
+  <text class="s" x="45" y="98">SSID "team", channel 12, HT20</text>
+  <text class="s" x="45" y="118">answers ~100 pings / s</text>
+  <rect class="box hw" x="330" y="48" width="270" height="120" rx="10"/>
+  <text class="t" x="345" y="76">ESP32 · csi_recv_router</text>
+  <text class="s" x="345" y="98">LLTF CSI: 64 sub-carriers × (imag, real)</text>
+  <text class="s" x="345" y="118">prints CSI_DATA lines (25 fields)</text>
+  <text class="s" x="345" y="138">USB serial, 921600 baud (COM4)</text>
+  <rect class="box hw" x="670" y="48" width="240" height="120" rx="10"/>
+  <text class="t" x="685" y="76">record_csi.py</text>
+  <text class="s" x="685" y="98">60 s labeled captures</text>
+  <text class="s" x="685" y="118">data/raw/&lt;label&gt;_&lt;time&gt;.csv</text>
+  <text class="s" x="685" y="138">(immutable source data)</text>
+  <path class="arr" d="M260,108 H326"/>
+  <path class="arr" d="M600,108 H666"/>
+
+  <!-- offline -->
+  <rect class="box" x="30" y="228" width="200" height="150" rx="10"/>
+  <text class="t" x="45" y="256">preprocess</text>
+  <text class="s" x="45" y="278">strict parser + validation</text>
+  <text class="s" x="45" y="298">3 corrupted packets excluded</text>
+  <text class="s" x="45" y="318">|H| of 51 usable sub-carriers</text>
+  <text class="s" x="45" y="338">→ data/processed/*.npz</text>
+  <text class="s" x="45" y="358">→ preprocessing_report</text>
+  <rect class="box" x="260" y="228" width="170" height="150" rx="10"/>
+  <text class="t" x="275" y="256">eda</text>
+  <text class="s" x="275" y="278">9 figures + stats</text>
+  <text class="s" x="275" y="298">from real recordings</text>
+  <rect class="box ml" x="460" y="228" width="200" height="150" rx="10"/>
+  <text class="t" x="475" y="256">features</text>
+  <text class="s" x="475" y="278">300-packet windows (~3 s)</text>
+  <text class="s" x="475" y="298">step 100 (~1 s)</text>
+  <text class="s" x="475" y="318">25 features (17 dynamic</text>
+  <text class="s" x="475" y="338">used by the model)</text>
+  <rect class="box ml" x="690" y="228" width="230" height="150" rx="10"/>
+  <text class="t" x="705" y="256">train</text>
+  <text class="s" x="705" y="278">recording-level 5-fold CV</text>
+  <text class="s" x="705" y="298">5 models × 2 feature sets</text>
+  <text class="s" x="705" y="318">selected: RBF-SVM</text>
+  <text class="s" x="705" y="338">→ models/*.joblib + config</text>
+  <text class="s" x="705" y="358">→ evaluation_report</text>
+  <rect class="box dss" x="950" y="228" width="220" height="150" rx="10"/>
+  <text class="t" x="965" y="256">dss_eval</text>
+  <text class="s" x="965" y="278">replays out-of-fold</text>
+  <text class="s" x="965" y="298">probabilities through DSS</text>
+  <text class="s" x="965" y="318">→ chooses thresholds</text>
+  <path class="arr" d="M790,168 V190 H130 V224"/>
+  <path class="arr" d="M230,303 H256"/>
+  <path class="arr" d="M430,303 H456"/>
+  <path class="arr" d="M660,303 H686"/>
+  <path class="arr" d="M920,303 H946"/>
+
+  <!-- online -->
+  <rect class="box hw" x="30" y="458" width="200" height="150" rx="10"/>
+  <text class="t" x="45" y="486">Sources</text>
+  <text class="s" x="45" y="508">SerialSource (live ESP32)</text>
+  <text class="s" x="45" y="528">ReplaySource (CSV, uses</text>
+  <text class="s" x="45" y="548">held-out fold model)</text>
+  <text class="s" x="45" y="568">Upload (offline analysis)</text>
+  <rect class="box ml" x="260" y="458" width="230" height="150" rx="10"/>
+  <text class="t" x="275" y="486">LiveMonitor</text>
+  <text class="s" x="275" y="508">rolling 300-packet buffer</text>
+  <text class="s" x="275" y="528">every 100 packets: features</text>
+  <text class="s" x="275" y="548">→ SVM → P(class)</text>
+  <rect class="box dss" x="520" y="458" width="250" height="150" rx="10"/>
+  <text class="t" x="535" y="486">Decision Support System</text>
+  <text class="s" x="535" y="508">confidence ≥ 0.6, mean of 5 windows</text>
+  <text class="s" x="535" y="528">confirm after 3 agreeing windows</text>
+  <text class="s" x="535" y="548">occupancy = P(still)+P(moving)</text>
+  <text class="s" x="535" y="568">alerts on confirmed changes</text>
+  <rect class="box" x="800" y="458" width="170" height="150" rx="10"/>
+  <text class="t" x="815" y="486">FastAPI :8000</text>
+  <text class="s" x="815" y="508">/api/status, /history</text>
+  <text class="s" x="815" y="528">/alerts, /analyze</text>
+  <text class="s" x="815" y="548">/source/*, /model</text>
+  <rect class="box" x="1000" y="458" width="170" height="150" rx="10"/>
+  <text class="t" x="1015" y="486">Next.js :3000</text>
+  <text class="s" x="1015" y="508">live monitor</text>
+  <text class="s" x="1015" y="528">offline analysis</text>
+  <text class="s" x="1015" y="548">model &amp; dataset pages</text>
+  <text class="s" x="1015" y="568">polls every 1 s</text>
+  <path class="arr" d="M230,533 H256"/>
+  <path class="arr" d="M490,533 H516"/>
+  <path class="arr" d="M770,533 H796"/>
+  <path class="arr" d="M970,533 H996"/>
+  <path class="arr dash" d="M805,378 V420 H375 V454"/>
+  <text class="s" x="560" y="414">model + config loaded at start-up</text>
+  <path class="arr dash" d="M345,168 V200 H14 V533 H26"/>
+  <text class="s" x="400" y="446">left dashed path = live serial input (software-tested; end-to-end with CSI pending hotspot)</text>
+</svg>

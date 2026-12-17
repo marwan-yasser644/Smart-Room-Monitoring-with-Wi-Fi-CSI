@@ -87,3 +87,18 @@ docs/docusaurus/website/node_modules
 **/managed_components/
 **/*.lock
 **/.vscode
+
+# ---- Smart Room Monitoring (CSI pipeline) ----
+# Local environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+dashboard/node_modules/
+dashboard/.next/
+dashboard/next-env.d.ts
+*.tsbuildinfo
+# Secrets
+.env
+.env.*
+# Raw and processed CSI recordings stay local (already covered by **/data above)
+data/

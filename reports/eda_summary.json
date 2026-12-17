@@ -1,0 +1,230 @@
+{
+  "per_recording": [
+    {
+      "recording_id": "empty_room_20261217_002127",
+      "label": "empty_room",
+      "start": "00:21:27",
+      "packets": 6124,
+      "mean_amplitude": 20.941,
+      "std_amplitude_all": 4.192,
+      "window_temporal_std_median": 2.061,
+      "window_temporal_std_p90": 2.685,
+      "rssi_mean": -53.19,
+      "rssi_std": 3.12,
+      "median_interval_ms": 8.14
+    },
+    {
+      "recording_id": "empty_room_20261217_003556",
+      "label": "empty_room",
+      "start": "00:35:56",
+      "packets": 6079,
+      "mean_amplitude": 20.218,
+      "std_amplitude_all": 4.019,
+      "window_temporal_std_median": 2.613,
+      "window_temporal_std_p90": 3.426,
+      "rssi_mean": -50.48,
+      "rssi_std": 0.5,
+      "median_interval_ms": 9.86
+    },
+    {
+      "recording_id": "empty_room_20261217_004342",
+      "label": "empty_room",
+      "start": "00:43:42",
+      "packets": 6045,
+      "mean_amplitude": 20.504,
+      "std_amplitude_all": 3.641,
+      "window_temporal_std_median": 1.958,
+      "window_temporal_std_p90": 2.187,
+      "rssi_mean": -51.96,
+      "rssi_std": 0.24,
+      "median_interval_ms": 9.93
+    },
+    {
+      "recording_id": "empty_room_20261217_004747",
+      "label": "empty_room",
+      "start": "00:47:47",
+      "packets": 6070,
+      "mean_amplitude": 20.408,
+      "std_amplitude_all": 4.191,
+      "window_temporal_std_median": 3.014,
+      "window_temporal_std_p90": 3.21,
+      "rssi_mean": -51.33,
+      "rssi_std": 0.47,
+      "median_interval_ms": 9.93
+    },
+    {
+      "recording_id": "empty_room_20261217_005149",
+      "label": "empty_room",
+      "start": "00:51:49",
+      "packets": 6074,
+      "mean_amplitude": 20.902,
+      "std_amplitude_all": 3.63,
+      "window_temporal_std_median": 2.075,
+      "window_temporal_std_p90": 2.539,
+      "rssi_mean": -51.38,
+      "rssi_std": 0.49,
+      "median_interval_ms": 9.93
+    },
+    {
+      "recording_id": "person_still_20261217_002645",
+      "label": "person_still",
+      "start": "00:26:45",
+      "packets": 6042,
+      "mean_amplitude": 19.422,
+      "std_amplitude_all": 4.313,
+      "window_temporal_std_median": 2.893,
+      "window_temporal_std_p90": 3.967,
+      "rssi_mean": -50.84,
+      "rssi_std": 1.01,
+      "median_interval_ms": 9.96
+    },
+    {
+      "recording_id": "person_still_20261217_003348",
+      "label": "person_still",
+      "start": "00:33:48",
+      "packets": 6033,
+      "mean_amplitude": 17.073,
+      "std_amplitude_all": 5.128,
+      "window_temporal_std_median": 4.429,
+      "window_temporal_std_p90": 4.961,
+      "rssi_mean": -49.08,
+      "rssi_std": 0.77,
+      "median_interval_ms": 9.95
+    },
+    {
+      "recording_id": "person_still_20261217_005455",
+      "label": "person_still",
+      "start": "00:54:55",
+      "packets": 6055,
+      "mean_amplitude": 19.949,
+      "std_amplitude_all": 4.019,
+      "window_temporal_std_median": 2.641,
+      "window_temporal_std_p90": 2.844,
+      "rssi_mean": -50.8,
+      "rssi_std": 0.65,
+      "median_interval_ms": 9.96
+    },
+    {
+      "recording_id": "person_still_20261217_005732",
+      "label": "person_still",
+      "start": "00:57:32",
+      "packets": 6070,
+      "mean_amplitude": 18.299,
+      "std_amplitude_all": 4.351,
+      "window_temporal_std_median": 3.045,
+      "window_temporal_std_p90": 3.969,
+      "rssi_mean": -49.88,
+      "rssi_std": 0.46,
+      "median_interval_ms": 9.92
+    },
+    {
+      "recording_id": "person_still_20261217_005939",
+      "label": "person_still",
+      "start": "00:59:39",
+      "packets": 6085,
+      "mean_amplitude": 18.641,
+      "std_amplitude_all": 4.523,
+      "window_temporal_std_median": 2.827,
+      "window_temporal_std_p90": 4.376,
+      "rssi_mean": -49.87,
+      "rssi_std": 0.87,
+      "median_interval_ms": 9.9
+    },
+    {
+      "recording_id": "person_moving_20261217_002855",
+      "label": "person_moving",
+      "start": "00:28:55",
+      "packets": 5444,
+      "mean_amplitude": 20.24,
+      "std_amplitude_all": 5.22,
+      "window_temporal_std_median": 3.461,
+      "window_temporal_std_p90": 4.843,
+      "rssi_mean": -51.56,
+      "rssi_std": 3.69,
+      "median_interval_ms": 9.89
+    },
+    {
+      "recording_id": "person_moving_20261217_003137",
+      "label": "person_moving",
+      "start": "00:31:37",
+      "packets": 6048,
+      "mean_amplitude": 20.802,
+      "std_amplitude_all": 3.845,
+      "window_temporal_std_median": 2.69,
+      "window_temporal_std_p90": 2.868,
+      "rssi_mean": -49.75,
+      "rssi_std": 0.45,
+      "median_interval_ms": 9.96
+    },
+    {
+      "recording_id": "person_moving_20261217_003940",
+      "label": "person_moving",
+      "start": "00:39:40",
+      "packets": 6068,
+      "mean_amplitude": 19.784,
+      "std_amplitude_all": 4.84,
+      "window_temporal_std_median": 3.061,
+      "window_temporal_std_p90": 3.982,
+      "rssi_mean": -50.2,
+      "rssi_std": 3.22,
+      "median_interval_ms": 9.89
+    },
+    {
+      "recording_id": "person_moving_20261217_010143",
+      "label": "person_moving",
+      "start": "01:01:43",
+      "packets": 6063,
+      "mean_amplitude": 19.892,
+      "std_amplitude_all": 3.948,
+      "window_temporal_std_median": 2.668,
+      "window_temporal_std_p90": 2.811,
+      "rssi_mean": -50.79,
+      "rssi_std": 0.63,
+      "median_interval_ms": 9.93
+    },
+    {
+      "recording_id": "person_moving_20261217_010516",
+      "label": "person_moving",
+      "start": "01:05:16",
+      "packets": 6056,
+      "mean_amplitude": 19.056,
+      "std_amplitude_all": 5.07,
+      "window_temporal_std_median": 3.424,
+      "window_temporal_std_p90": 4.663,
+      "rssi_mean": -50.75,
+      "rssi_std": 2.18,
+      "median_interval_ms": 9.94
+    }
+  ],
+  "per_class_mean_of_recordings": {
+    "empty_room": {
+      "mean_amplitude": 20.595,
+      "window_temporal_std_median": 2.344,
+      "rssi_mean": -51.668,
+      "rssi_std": 0.964
+    },
+    "person_still": {
+      "mean_amplitude": 18.677,
+      "window_temporal_std_median": 3.167,
+      "rssi_mean": -50.094,
+      "rssi_std": 0.752
+    },
+    "person_moving": {
+      "mean_amplitude": 19.955,
+      "window_temporal_std_median": 3.061,
+      "rssi_mean": -50.61,
+      "rssi_std": 2.034
+    }
+  },
+  "figures": [
+    "01_class_counts.png",
+    "02_packets_per_recording.png",
+    "03_amplitude_heatmaps.png",
+    "04_amplitude_over_time.png",
+    "05_value_distributions.png",
+    "06_variability_per_recording.png",
+    "07_subcarrier_profiles.png",
+    "08_session_drift.png",
+    "09_packet_intervals.png"
+  ]
+}

@@ -1,0 +1,31 @@
+<section id="dss">
+<p class="kicker">13 · Decision support system</p>
+<h2>DSS decision flow: never trust one window</h2>
+<!-- host 1664x560. Main row top 0 h150: B1 0 · B2 351 · B3 702 · B4 1053 · B5 1404 (w260). Outcomes top 290 h130 under B3, B4, B5. Strip top 460 h100. -->
+<div style="position:relative; width:1664px; height:560px; margin-top:40px">
+<p class="step" style="position:absolute; left:0; top:0; width:260px; height:150px; box-sizing:border-box">1 · Class probabilities, every ~1 s</p>
+<p class="step" style="position:absolute; left:351px; top:0; width:260px; height:150px; box-sizing:border-box">2 · Average the last 5 windows</p>
+<p class="step key" style="position:absolute; left:702px; top:0; width:260px; height:150px; box-sizing:border-box">3 · Top probability ≥ 60%?</p>
+<p class="step key" style="position:absolute; left:1053px; top:0; width:260px; height:150px; box-sizing:border-box">4 · Same state 3 windows in a row?</p>
+<p class="step out" style="position:absolute; left:1404px; top:0; width:260px; height:150px; box-sizing:border-box">5 · Confirm the room state</p>
+<p class="step warn" style="position:absolute; left:702px; top:290px; width:260px; height:130px; box-sizing:border-box">Report “uncertain”</p>
+<p class="step" style="position:absolute; left:1053px; top:290px; width:260px; height:130px; box-sizing:border-box">Keep current state (change pending)</p>
+<p class="step" style="position:absolute; left:1404px; top:290px; width:260px; height:130px; box-sizing:border-box">Alert only if the state changed</p>
+<p class="txt" style="position:absolute; left:0; top:290px; width:600px">Smoothing and confirmation stop one noisy window from flipping the decision.</p>
+<div class="card tint" style="position:absolute; left:0; top:460px; width:1664px; height:100px; box-sizing:border-box; padding:0 32px; flex-direction:row; align-items:center; gap:20px"><x-icon name="Home" style="width:40px; height:40px; color:#2468C4"></x-icon><p class="txt" style="color:#12203A"><b>In parallel, occupancy:</b> P(still) + P(moving) ≥ 70% → occupied · ≤ 30% → unoccupied · otherwise uncertain</p></div>
+<x-connector x1="260" y1="75" x2="351" y2="75" head="end" style="color:#687385; border-width:3px"></x-connector>
+<x-connector x1="611" y1="75" x2="702" y2="75" head="end" style="color:#687385; border-width:3px"></x-connector>
+<x-connector x1="962" y1="75" x2="1053" y2="75" head="end" style="color:#148F63; border-width:3px"></x-connector>
+<x-connector x1="1313" y1="75" x2="1404" y2="75" head="end" style="color:#148F63; border-width:3px"></x-connector>
+<x-connector x1="832" y1="150" x2="832" y2="290" head="end" style="color:#D9592A; border-width:3px"></x-connector>
+<x-connector x1="1183" y1="150" x2="1183" y2="290" head="end" style="color:#D9592A; border-width:3px"></x-connector>
+<x-connector x1="1534" y1="150" x2="1534" y2="290" head="end" style="color:#687385; border-width:3px"></x-connector>
+<p class="small" style="position:absolute; left:976px; top:22px; width:64px; text-align:center; color:#0E5E41; font-weight:600">Yes</p>
+<p class="small" style="position:absolute; left:1327px; top:22px; width:64px; text-align:center; color:#0E5E41; font-weight:600">Yes</p>
+<p class="small" style="position:absolute; left:848px; top:200px; width:60px; color:#B0461C; font-weight:600">No</p>
+<p class="small" style="position:absolute; left:1199px; top:200px; width:60px; color:#B0461C; font-weight:600">No</p>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI · Room state only: no identity, counting or health claims</p>
+<p class="pageno"></p>
+<aside>The decision support system sits between the model and the user. Every second it receives three probabilities. It averages the last five windows, then asks two questions. Is the top probability at least 60%? If not, it reports uncertain instead of guessing. Has the same state appeared three windows in a row? If not, it keeps the current state and marks a change as pending. Only a confirmed state is reported, and alerts are raised only when the confirmed state changes. In parallel it decides occupancy by adding the still and moving probabilities. The DSS never claims identity, counting or health information.</aside>
+</section>

@@ -1,0 +1,14 @@
+# Python dependencies for the Smart Room CSI pipeline (install into .venv, NOT the ESP-IDF env).
+# Versions are the ones the pipeline was built and tested with (Python 3.11.6).
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+pyserial==3.5
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+# tests
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,20 @@
+<section id="hardware">
+<p class="kicker">05 · Hardware setup</p>
+<h2>ESP32 and a Wi-Fi hotspot</h2>
+<div class="body-top" style="display:flex; gap:16px; align-items:stretch">
+<div class="card" style="flex:1"><div class="badge"><x-icon name="Globe"></x-icon></div><h3>Wi-Fi hotspot</h3><p class="txt">The transmitter. Channel 12, 20 MHz.</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1"><div class="badge"><x-icon name="Activity"></x-icon></div><h3>ESP32 board</h3><p class="txt">Pings the hotspot ~100 times/s and measures CSI on every reply.</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1"><div class="badge"><x-icon name="Link"></x-icon></div><h3>USB serial</h3><p class="txt">921,600 baud; one CSI_DATA text line per packet.</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card" style="flex:1"><div class="badge"><x-icon name="Code"></x-icon></div><h3>Laptop</h3><p class="txt">record_csi.py saves each capture as a labelled CSV file.</p></div>
+</div>
+<div class="grid2" style="margin-top:36px">
+<div class="callout info"><x-icon name="Clock"></x-icon><p class="txt"><b>Recording protocol:</b> 30 s to get into position, then 60 s of capture.</p></div>
+<div class="callout info"><x-icon name="Settings"></x-icon><p class="txt"><b>Unchanged:</b> ESP32 firmware (Espressif csi_recv_router) and Wi-Fi settings.</p></div>
+</div>
+<p class="foot">Smart Room Monitoring with Wi-Fi CSI</p>
+<p class="pageno"></p>
+<aside>The hardware is deliberately minimal. A phone hotspot acts as the transmitter on channel 12. The ESP32 runs Espressif's csi_recv_router example: it pings the hotspot about 100 times per second and the Wi-Fi chip measures CSI on each reply. The CSI arrives on the laptop as text lines over USB at 921,600 baud, and our record_csi.py script gives a 30-second countdown and then records 60 seconds into a labelled CSV. We did not modify the firmware or the Wi-Fi configuration.</aside>
+</section>
